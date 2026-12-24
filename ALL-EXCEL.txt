@@ -1,5 +1,5 @@
 ES-DE_PS3_Alternative_Emulators_Manager=1.3.0
-Github_LibRetro_Thumbnails_Downloader_SeleniumVBA=4.0.4
+Github_LibRetro_Thumbnails_Downloader_SeleniumVBA=4.0.5
 MAME_Game_N_Watch_Video_Options_Customization_ES-DE=1.0
 MAME_Game_N_Watch_Video_Options_Customization_RetroBat=1.0
 RetroArch_Libretro_Thumbnails_Downloader_with_Rom_Renamer=3.2
@@ -10,5 +10,5 @@ Selenium_Basic_XPath_Generator=1.2
 SeleniumVBA_-_XPath_Generator=2.0
 Tetris_in_Excel_with_Ghost=2.1
 Tetris_in_Excel_PATTERN=1.0
-Thumbnails_LibRetro_Downloader_Selenium=4.0.4
-Thumbnails_LibRetro_Downloader_SeleniumVBA=4.0.4
+Thumbnails_LibRetro_Downloader_Selenium=4.0.5
+Thumbnails_LibRetro_Downloader_SeleniumVBA=4.0.5
