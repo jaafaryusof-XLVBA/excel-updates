@@ -7,6 +7,7 @@ RetroArch_Libretro_Thumbnails_Downloader_with_Rom_Renamer=4.0
 RetroBat_External_Storage_Linker=1.0
 RetroBat_PS3_HDD_N_Disc_m3u_Generator_N_XML_editor=2.0
 RetroArch_Thumbnails_Downloader_Selenium_Basic=4.0
+RetroArch_Thumbnails_Scraper_Update=5.0
 Selenium_Basic_XPath_Generator=1.2
 SeleniumVBA_-_XPath_Generator=2.0
 Tetris_in_Excel_with_Ghost=2.1
